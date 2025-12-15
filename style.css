@@ -1,0 +1,159 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.navbarsection {
+    background-color: black;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.link {
+    color: azure;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.link:hover{
+    color: grey;   
+}
+
+.bannersection{
+    background-color: bisque;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-image: url("https://cdn.pixabay.com/photo/2022/05/11/09/12/data-7188890_1280.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover ;
+    text-align: center;
+    padding: 0px 100px;
+}
+
+.bannertittle{
+    font-size: 45px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: azure;
+}
+
+.visitbutton{
+    background-color: whitesmoke;
+    font-size: 20px;
+    padding: 10px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.bannerpera{
+    color: rgb(199, 179, 245);
+    font-size: 25px;
+}
+
+.coursecontainer{
+    display: flex;
+    flex-direction: row;
+    padding: 20px 30px;
+    gap: 20px;
+}
+
+.course{
+    background-color: black;
+    color: bisque;
+    font-size: 25px;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+.course:hover{
+    box-shadow: 10px 10px 20px black;
+}
+.courseheading{
+    text-align: center;
+    font-size: 70px;
+    margin-bottom: 50px;
+}
+
+.coursesection{
+    margin: 100px 50px;
+}
+
+.facilitycontainer{
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+    padding: 5%;
+}
+.facility{
+    width: 30%;
+    border: 1px black;
+    padding: 10px;
+    background-color: beige;
+    border-radius: 10px;
+    text-align: center;
+
+}
+
+
+.facility img {
+    width: 100%;
+    height: 70%;
+}
+
+.facilityheading{
+    text-align: center;
+    font-size: 40px;
+}
+.enrollsection{
+    background-color: burlywood;
+    height: 250px;
+    margin: 5% 20%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 0% 5%;
+    background-image: url(https://media.istockphoto.com/id/865457032/vector/abstract-futuristic-cyberspace-with-binary-code-matrix-background-with-digits-well-organized.jpg?s=612x612&w=0&k=20&c=IQcdedY8fn_DMq6nwc5MaHUBe0H0d5DPyibHR8J2usk=);
+    color: azure;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.Contactbutton{
+    background-color: maroon;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.footersection{
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    gap: 20%;
+    justify-content: center;
+    padding: 10% 0%;
+}
+.footerform{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.addressfooter{
+    color: azure;
+    
+}
+
+
